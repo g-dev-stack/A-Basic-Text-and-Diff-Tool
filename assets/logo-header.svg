@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 96" width="360" height="96" role="img" aria-label="TextLite">
+  <rect width="360" height="96" rx="14" fill="#f3ede4"/>
+  <text
+    x="180"
+    y="63"
+    text-anchor="middle"
+    fill="#1f1c1a"
+    font-family="'New York', 'Iowan Old Style', 'Palatino Linotype', 'Book Antiqua', Palatino, Georgia, serif"
+    font-style="italic"
+    font-weight="500"
+    font-size="56"
+    letter-spacing="-1.4"
+  >TextLite</text>
+</svg>
