@@ -4,7 +4,10 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; font-src data:;" />
-  <title>TextLite — Offline Text &amp; Diff Tool</title>
+  <meta name="application-name" content="A Basic Text and Diff Tool" />
+  <meta name="author" content="Gokul K L" />
+  <meta name="copyright" content="© 2026 Gokul K L. All rights reserved. Personal, non-commercial use only." />
+  <title>A Basic Text and Diff Tool — Offline</title>
   <style>
     :root {
       --font-script: "New York", "Iowan Old Style", "Palatino Linotype", "Book Antiqua", Palatino, Georgia, serif;
@@ -12,14 +15,14 @@
       --font-display: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
       --font-mono: "SF Mono", "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
 
-      /* TextLite Warm Beige Base + Arlen-Inspired Gradient Palette */
+      /* A Basic Text and Diff Tool Warm Beige Base + Arlen-Inspired Gradient Palette */
       --bg: #f3ede4;
       --pearl: #ebe0e3;
       --coral: #eb7b5c;
       --crimson: #f03737;
       --orchid: #bb8dc1;
 
-      /* Module Accent: TextLite (#5a7899 light / #85a6c9 dark) */
+      /* Module Accent: A Basic Text and Diff Tool (#5a7899 light / #85a6c9 dark) */
       --module-accent: #5a7899;
       --module-accent-soft: rgba(90, 120, 153, 0.14);
 
@@ -296,7 +299,7 @@
     .module-title {
       font-family: var(--font-script);
       font-style: italic;
-      font-size: 24px;
+      font-size: 19px;
       font-weight: 500;
       letter-spacing: -0.02em;
       line-height: 1;
@@ -450,9 +453,19 @@
       flex: 1;
       display: flex;
       min-height: 0;
-      padding: 0 22px 18px;
+      padding: 0 22px 8px;
       gap: 16px;
       overflow: hidden;
+    }
+
+    .app-footer {
+      flex-shrink: 0;
+      text-align: center;
+      padding: 4px 22px 10px;
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--text-subtle);
+      user-select: none;
     }
 
     .mode-view {
@@ -1542,7 +1555,7 @@
   <header class="top-bar">
     <div class="hb-left">
       <div class="module-badge">
-        <span class="module-title">TextLite</span>
+        <span class="module-title">A Basic Text and Diff Tool</span>
       </div>
       <span class="ram-pill">RAM-Only</span>
     </div>
@@ -1615,7 +1628,7 @@
 
   <!-- Module Title Header -->
   <section class="module-hero">
-    <h1 class="module-hero-title">TextLite</h1>
+    <h1 class="module-hero-title">A Basic Text and Diff Tool</h1>
     <p class="module-hero-sub">Clean, format, convert cases, test regex, and compare diffs completely in browser RAM.</p>
   </section>
 
@@ -1714,7 +1727,7 @@
       </div>
 
       <!-- Inspector Sidebar (Mode 1) -->
-      <aside class="inspector-sidebar" aria-label="TextLite Inspector">
+      <aside class="inspector-sidebar" aria-label="A Basic Text and Diff Tool Inspector">
         <!-- Card 1: Case Converter -->
         <div class="pref-group">
           <div class="group-header">
@@ -2041,6 +2054,10 @@
       </aside>
     </section>
   </main>
+
+  <footer class="app-footer">
+    © 2026 Gokul K L. All rights reserved. Personal, non-commercial use only.
+  </footer>
 </div>
 
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
@@ -4043,7 +4060,7 @@
 
     /* ================= INITIALIZATION ================= */
     mainEditor.value = [
-      'Welcome to TextLite — 100% Private, Offline & RAM-Only.',
+      'Welcome to A Basic Text and Diff Tool — 100% Private, Offline & RAM-Only.',
       '',
       'This sample paragraph has   extra   spaces and broken',
       'line wraps from a PDF export so you can test',

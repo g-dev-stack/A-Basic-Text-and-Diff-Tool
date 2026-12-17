@@ -1,13 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 76" width="280" height="76" role="img" aria-label="TextLite">
-  <text
-    x="140"
-    y="56"
-    text-anchor="middle"
-    fill="#f3ede4"
-    font-family="'New York', 'Iowan Old Style', 'Palatino Linotype', 'Book Antiqua', Palatino, Georgia, serif"
-    font-style="italic"
-    font-weight="500"
-    font-size="60"
-    letter-spacing="-1.5"
-  >TextLite</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 96" width="880" height="96" role="img" aria-label="A Basic Text and Diff Tool">
+  <style>
+    .wordmark {
+      font-family: "New York", "Iowan Old Style", "Palatino Linotype", "Book Antiqua", Palatino, Georgia, serif;
+      font-style: italic;
+      font-weight: 400;
+      font-size: 68px;
+      letter-spacing: -1px;
+      fill: #1f1c1a;
+    }
+    @media (prefers-color-scheme: dark) {
+      .wordmark {
+        fill: #f3ede4;
+      }
+    }
+  </style>
+  <text x="50%" y="68" text-anchor="middle" class="wordmark">A Basic Text and Diff Tool</text>
 </svg>
