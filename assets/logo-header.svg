@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 96" width="760" height="96" role="img" aria-label="A Basic File Encryptor">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 96" width="820" height="96" role="img" aria-label="A Basic Text and Diff Tool">
   <style>
     .wordmark {
       font-family: "Roboto", "Roboto Flex", system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
@@ -14,5 +14,5 @@
       }
     }
   </style>
-  <text x="50%" y="66" text-anchor="middle" class="wordmark">A Basic File Encryptor</text>
+  <text x="50%" y="66" text-anchor="middle" class="wordmark">A Basic Text and Diff Tool</text>
 </svg>
