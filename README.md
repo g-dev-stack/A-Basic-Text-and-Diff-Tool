@@ -1,5 +1,5 @@
 <div align="center">
-<!-- Warm Minimalist Header matching A Basic Text and Diff Tool UI -->
+<!-- Google Material 3 Header matching A Basic Text and Diff Tool UI -->
 <br>
 
 <h1>
@@ -8,17 +8,17 @@
 <p>
   <strong>Fast, private, offline text cleaner, code formatter, regex tester &amp; diff tool right in your browser, with no uploads, no accounts, no paywalls, and no ads.</strong>
 </p>
-<!-- Aesthetic Status Badges matching the app's pill tags -->
+<!-- Material 3 Pill Status Badges -->
 <p>
-  <img src="https://img.shields.io/badge/100%25_Offline-CSP_Locked-d9e8dc?style=for-the-badge&labelColor=e8f2ea&color=2d5a3c" alt="100% Offline CSP Locked">
-  <img src="https://img.shields.io/badge/Zero_Telemetry-RAM_Only-dce5ef?style=for-the-badge&labelColor=edf2f7&color=3f5b78" alt="Zero Telemetry RAM Only">
-  <img src="https://img.shields.io/badge/Single_HTML-No_Install-eceae4?style=for-the-badge&labelColor=f5f4f0&color=4a4843" alt="Single HTML File">
+  <img src="./assets/badge-local.svg" alt="100% Offline: CSP Locked" height="32">
+  <img src="./assets/badge-telemetry.svg" alt="Zero Telemetry: RAM Only" height="32">
+  <img src="./assets/badge-offline.svg" alt="Single HTML: No Install" height="32">
 </p>
 <br>
 
-<!-- Primary Action Button matching A Basic Text and Diff Tool's slate-blue accent CTA -->
+<!-- Primary Action Button (Material 3 Pill) -->
 <a href="./a-basic-text-and-diff-tool.html">
-  <img src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F_Download_A_Basic_Text_and_Diff_Tool-5a7899?style=for-the-badge&logoColor=white" alt="Download A Basic Text and Diff Tool" height="42">
+  <img src="./assets/btn-download.svg" alt="Download A Basic Text and Diff Tool" height="44">
 </a>
 <p>
   <sub><em>(If clicking opens the code view on GitHub, click the <strong>Download raw file</strong> button on the right side to save it.)</em></sub>
@@ -82,14 +82,14 @@ There is nothing to install and no sign-up required. Everything runs inside your
       <ul>
         <li><strong>Built-In Formatters &amp; Encoders:</strong> Pretty-print, minify, and sort keys for <strong>JSON</strong> (with line/column syntax errors), format/minify <strong>XML/HTML</strong>, convert <strong>CSV → Markdown / JSON</strong>, and run UTF-8-safe <strong>Base64</strong> &amp; <strong>URL</strong> encode/decode.</li>
         <li><strong>Live Floating Metrics HUD:</strong> Real-time counts for characters, characters (no space), words, sentences, paragraphs, lines, reading time, matches, line ending (`LF` / `CRLF` / `Mixed`), and hidden Unicode chars.</li>
-        <li><strong>Static Background &amp; Low-Power Mode:</strong> Zero background animations by default, plus a header Low-Power toggle to disable blur effects on older laptops.</li>
+        <li><strong>Static Material 3 Interface:</strong> Clean tonal surfaces with zero background animations or blur effects for smooth performance on older laptops.</li>
       </ul>
     </td>
   </tr>
 </table>
 
 * **Prose Wrap & Code Monospace Modes:** Switch between wrapped writing view and monospace code view with a cached line-number gutter (`Tab` inserts 2 spaces only in Code mode for clean keyboard accessibility).
-* **Light & Dark Themes:** Warm daylight interface and obsidian dark mode built for long editing sessions.
+* **Light & Dark Themes:** Clean Material 3 light and dark tonal themes built for long editing sessions.
 
 ---
 
